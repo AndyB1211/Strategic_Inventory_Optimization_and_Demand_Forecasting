@@ -15,10 +15,10 @@ This project addresses a critical challenge in retail operations: the "Inventory
 The chart below illustrates the shift from stagnant historical inventory (Grey) to optimized safety stock requirements (Blue). The "Gap" represents the unmet demand potential that this model aims to capture.
 
 ### Visualizing the Impact: The Dumbbell Analysis
-![Inventory Gap Analysis](visuals/precision_visualizer.png)
+![Inventory Gap Analysis](precision_visualizer.png)
 
 ### Regional Demand Volume
-![Regional Demand Analysis](visuals/inventory_gap_analysis.png)
+![Regional Demand Analysis](inventory_gap_analysis.png)
 
 ## Methodology & Technical Stack
 To ensure real-world reliability, the project utilizes an ensemble-based analytical framework:
@@ -40,4 +40,5 @@ To ensure real-world reliability, the project utilizes an ensemble-based analyti
 ├── visuals/            
 ├── requirements.txt    
 └── README.md           
+
 
